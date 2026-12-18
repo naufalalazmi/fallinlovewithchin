@@ -1,0 +1,157 @@
+:root{--brown:#4d0505;--maroon:#4d0505;--gold:#c9a24b;--cream:#f5ecd9;--ink:#2a1812}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font-family:"Josefin Sans",sans-serif;font-weight:300;background:var(--brown);color:var(--ink);line-height:1.7}
+body.locked{overflow:hidden;height:100vh}
+main{max-width:520px;margin:0 auto;overflow:hidden;background:var(--cream)}
+h1,h2,h3,.eyebrow,.title,.btn,.drow b,.names{font-family:Cinzel,serif;font-weight:500}
+section{padding:3.5rem 1.5rem;text-align:center;position:relative}
+.dark{background:var(--brown);color:var(--cream)}.cream{background:var(--cream)}
+.eyebrow{letter-spacing:.2em;font-size:.85rem;color:var(--maroon);margin-bottom:.8rem}.eyebrow.gold{color:var(--gold)}
+.title{font-size:1.6rem;color:var(--maroon);margin-bottom:.6rem}
+.lead{max-width:420px;margin:0 auto 1.2rem;font-size:.98rem}.lead.dk{color:var(--ink)}
+.names{font-size:2.3rem;line-height:1.25;margin:.4rem 0 1.2rem}
+.btn{display:inline-block;margin-top:1rem;padding:.75rem 1.8rem;border:1px solid var(--gold);background:var(--gold);color:var(--brown);text-decoration:none;font-size:.9rem;letter-spacing:.08em;cursor:pointer;border-radius:2px;transition:.2s}
+.btn.dark{background:var(--brown);color:var(--gold);border-color:var(--brown)}.dark .btn.dark{border-color:var(--gold)}
+.btn.sm{padding:.4rem 1rem;font-size:.8rem;margin-top:.6rem}
+.btn:hover{filter:brightness(1.15)}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+/* envelope */
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.5rem;max-width:340px;margin:1.2rem auto}
+.count div{border:1px solid var(--gold);padding:.6rem 0}.count b{display:block;font:500 1.6rem Cinzel,serif}.count small{font-size:.75rem}
+/* hero */
+.hero{background:var(--maroon);color:var(--cream);padding-top:4rem}.hero .eyebrow{color:var(--gold)}
+.arch{width:200px;height:260px;margin:0 auto;border:3px solid var(--gold);border-radius:100px 100px 6px 6px;overflow:hidden;background:rgba(201,162,75,.15)}
+.arch img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .btn.dark{background:var(--gold);color:var(--brown)}
+/* couple */
+.couple{display:flex;flex-direction:column;align-items:center;gap:1rem;margin:2.2rem 0}
+.couple h2{font-size:1.45rem;color:var(--gold);margin-bottom:.4rem}
+.ig{color:var(--gold);font-size:.9rem}
+.verse{font:1.5rem/2.2 Amiri,serif;direction:rtl;margin:1rem 0}
+/* events */
+.event{margin:2rem 0}
+.datecard{background:var(--brown) var(--ev,none) center/cover;color:var(--cream);border:1px solid var(--gold);padding:1.6rem 1rem;position:relative;isolation:isolate}
+.datecard::before{content:"";position:absolute;inset:0;background:rgba(42,24,18,.72);z-index:-1}
+.datecard h3{color:var(--gold);font-size:1.4rem}
+.dline{height:1px;background:var(--gold);margin:.8rem auto;width:70%}
+.drow{display:flex;justify-content:center;align-items:center;gap:1rem}.drow b{font-size:3rem;line-height:1;color:var(--gold)}
+.time{font-size:1.05rem}.dlink{display:inline-block;margin-top:.6rem;color:var(--gold);font-size:.9rem}
+.venue-name{margin:1.2rem 0 .2rem;color:var(--maroon)}
+.addr{display:block;margin:1rem auto;max-width:360px;color:var(--ink);text-underline-offset:4px}
+.map iframe{width:100%;height:240px;border:2px solid var(--gold);margin:.6rem 0}
+/* story + gallery */
+.story{text-align:left;margin-top:1.8rem}.story p{margin-bottom:1rem}
+#galeri[hidden]{display:none}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:.5rem;margin-top:1rem}
+.gallery img{width:100%;aspect-ratio:3/4;object-fit:cover;border:2px solid var(--gold);display:block}
+.gallery img:first-child{grid-column:span 2;aspect-ratio:4/3}
+/* rsvp */
+.count-wish{font:500 .9rem Cinzel,serif;color:var(--maroon);margin-bottom:1rem}
+.form{display:grid;gap:.8rem;max-width:420px;margin:0 auto;text-align:left}
+input,select,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid var(--gold);background:#fffaf0;color:var(--ink);border-radius:2px}
+.hp{position:absolute;left:-9999px}
+.note{font-size:.9rem;text-align:center;min-height:1.2rem}
+.wishes{max-width:420px;margin:2rem auto 0;max-height:420px;overflow-y:auto;display:grid;gap:.7rem;text-align:left}
+.wish{border-left:3px solid var(--gold);background:#fffaf0;padding:.5rem 1rem}.wish b{display:block;font-family:Cinzel,serif;color:var(--maroon)}.wish q{quotes:"\201C" "\201D"}
+/* gift */
+.gift-title{font-size:1.6rem;color:var(--maroon);margin-bottom:.8rem}
+.card{max-width:380px;margin:1rem auto;border:1px solid var(--gold);padding:1.2rem;background:#fffaf0;display:grid;gap:.2rem}
+.card small{color:var(--maroon);letter-spacing:.1em}.card b{font:500 1.3rem Cinzel,serif;letter-spacing:.05em}
+.card[hidden]{display:none}
+/* closing */
+.closing{background:var(--maroon);color:var(--cream);text-align:center;padding-top:2rem}
+.closing-in{padding:1.5rem 1.5rem 3rem}.closing .names{color:var(--gold)}.small{font-size:.9rem}
+/* nav + misc */
+.side{position:fixed;right:max(.5rem,calc(50vw - 258px));top:50%;transform:translateY(-50%);z-index:30;display:flex;flex-direction:column;gap:.4rem}
+.side a{width:34px;height:34px;border-radius:50%;background:var(--brown);border:1px solid var(--gold);display:grid;place-items:center}
+.side svg{width:16px;height:16px;fill:var(--gold)}
+.bar{position:fixed;left:max(.6rem,calc(50vw - 256px));bottom:.8rem;z-index:30;display:flex;align-items:center;gap:.5rem;background:var(--brown);color:var(--cream);border:1px solid var(--gold);border-radius:30px;padding:.35rem .9rem .35rem .6rem;font-size:.75rem;line-height:1.2}
+.bar svg{width:18px;height:18px;fill:var(--gold)}.bar small{display:block}.bar b{font-weight:600}
+.music{position:fixed;right:max(.6rem,calc(50vw - 256px));bottom:.8rem;z-index:30;width:42px;height:42px;border-radius:50%;border:1px solid var(--gold);background:var(--brown);color:var(--gold);font-size:1.1rem;cursor:pointer}
+.music.on{animation:spin 6s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.reveal{opacity:0;transform:translateY(16px);transition:.8s}.reveal.in{opacity:1;transform:none}
+@media(min-width:420px){.couple{flex-direction:row;text-align:left}.couple.rev{flex-direction:row-reverse;text-align:right}.arch{flex:none;width:170px;height:225px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
+/* cover */
+.env{position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:100;background:#4d0505;color:#e8d9b5;display:flex;flex-direction:column;overflow-y:auto;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
+.env.open{transform:translateY(-100%)}
+.env-in{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.5rem 1.5rem}
+.gadang{width:min(82%,320px);height:auto;margin-bottom:1.6rem}
+.tw{font:500 1.15rem "Cormorant Garamond",serif}
+.script{font:400 clamp(2.4rem,11vw,3.4rem)/1.2 "Pinyon Script",cursive;margin:.3rem 0 1.4rem}
+.kyth{font:500 1.4rem "Cormorant Garamond",serif;color:#fff}
+.gname{font:400 1.9rem "Cormorant Garamond",serif;margin:.1rem 0 1.1rem}.gname b{font-weight:400}
+.openbtn{display:inline-flex;align-items:center;gap:.5rem;margin-top:.8rem;padding:.7rem 1.1rem;border:0;border-radius:6px;background:#e5d6b0;color:#4d0505;font:500 .95rem Poppins,sans-serif;cursor:pointer}
+.openbtn:hover{filter:brightness(1.08)}
+
+/* palet gelap mengikuti cover: marun #4d0505 + krem #e8d9b5 */
+.dark,.hero,.closing,.side,.bar,.music{--gold:#e8d9b5}
+.hero .btn.dark,.dark .btn.dark{background:var(--gold);color:#4d0505;border-color:var(--gold)}
+
+/* hero: latar krem + bingkai oval, mengikuti referensi */
+.hero{--gold:#b8863b;--hb:#5a3526;background:linear-gradient(180deg,#f7eed9,#f1e4c8);color:var(--hb);padding:2.6rem 1.5rem 3rem}
+.hero .eyebrow{font:400 .8rem "Josefin Sans",sans-serif;letter-spacing:.4em;text-transform:uppercase;color:var(--hb);margin-bottom:.6rem}
+.hero .names{font:500 clamp(2.1rem,9.5vw,2.9rem)/1.2 Cinzel,serif;color:var(--hb);margin:.2rem 0 1.8rem}
+.hframe{width:min(72%,260px);aspect-ratio:2/3;margin:0 auto 1.6rem;padding:7px;border:1px solid var(--gold);border-radius:999px}
+.hphoto{width:100%;height:100%;border:4px solid var(--gold);border-radius:999px;overflow:hidden;background:var(--hb)}
+.hphoto img{width:100%;height:100%;object-fit:cover;display:block}
+.hero .count{max-width:300px;gap:.4rem;margin:0 auto 1rem}
+.hero .count div{border:0;padding:0}
+.hero .count b{font:500 2.4rem/1.1 "Cormorant Garamond",serif;color:var(--hb)}
+.hero .count small{font:400 .7rem "Josefin Sans",sans-serif;letter-spacing:.15em;text-transform:uppercase;color:var(--hb)}
+.hero .btn.dark{background:var(--hb);color:#f5ecd9;border-color:var(--hb)}
+
+/* seluruh halaman: latar krem gradasi + teks cokelat (sama seperti hero) */
+:root{--hb:#5a3526;--cg:linear-gradient(180deg,#f7eed9,#f1e4c8)}
+body{background:#f4e9d0}
+main,.cream{background:var(--cg)}
+.dark,.closing,.env{--gold:#b8863b;--hb:#5a3526;background:var(--cg);color:var(--hb)}
+.dark .eyebrow.gold,.closing .names,.dark .couple h2,.dark .ig,.cream .eyebrow{color:var(--hb)}
+.dark .eyebrow.gold{font-family:"Josefin Sans",sans-serif;letter-spacing:.35em;text-transform:uppercase;font-weight:400}
+.dark .btn.dark,.closing .btn.dark{background:var(--hb);color:#f5ecd9;border-color:var(--hb)}
+.gallery img,.arch{border-color:var(--gold)}
+/* cover */
+.env .tw,.env .script,.env .gname{color:var(--hb)}
+.env .kyth{color:var(--hb)}
+.env .openbtn{background:var(--hb);color:#f5ecd9}
+
+/* cover: warna mengikuti gambar rumah gadang */
+.env{--hb:#5f2401;background:#f6ead1;color:var(--hb)}
+.env .tw,.env .script,.env .gname,.env .kyth{color:var(--hb)}
+.env .openbtn{background:var(--hb);color:#f6ead1}
+
+/* font mengikuti cover: Cormorant Garamond (teks) + Pinyon Script (nama) */
+h1,h2,h3,.title,.btn,.drow b,.count-wish,.card b,.wish b{font-family:"Cormorant Garamond",serif;font-weight:600}
+.eyebrow,.hero .eyebrow,.dark .eyebrow.gold,.cream .eyebrow{font:500 1.3rem "Cormorant Garamond",serif;letter-spacing:.04em;text-transform:none}
+.names,.hero .names,.closing .names{font:400 clamp(2.7rem,12.5vw,3.7rem)/1.2 "Pinyon Script",cursive;letter-spacing:0}
+.couple h2{font-size:1.75rem}
+.title,.gift-title{font-size:2rem}
+.datecard h3{font-size:1.7rem}.drow b{font-size:3.4rem}
+.btn{font-size:1.1rem;letter-spacing:.05em}
+.count-wish{font-size:1.1rem}
+.hero .count small{font:500 1.05rem "Cormorant Garamond",serif;letter-spacing:.05em;text-transform:none}
+.hero .count b{font-weight:600}
+
+/* nama mempelai: rapi, gelar di baris sendiri */
+.couple .info{flex:1;min-width:0}
+.couple h2{font-size:1.6rem;line-height:1.2;margin-bottom:.5rem;text-wrap:balance}
+.couple h2 small{display:block;font-size:1.05rem;font-weight:500;letter-spacing:.06em;margin-top:.15rem;opacity:.85}
+.couple .info p{line-height:1.5;margin-bottom:.5rem;font-size:.95rem}
+.couple .ig{font-size:.9rem}
+
+/* logo bank */
+.card .bl{height:36px;width:auto;max-width:160px;margin:0 auto .5rem;display:block;object-fit:contain}
+.credit{font-size:.7rem;opacity:.6;margin-top:1.2rem}
+
+/* gelar depan (Ns.) sama kecil dengan gelar belakang; link Instagram */
+.couple h2 small.pre{display:inline;font-size:1.05rem;margin:0 .35em 0 0;letter-spacing:.06em}
+.couple h2 small:empty{display:none}
+a.ig{display:inline-block;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1px;cursor:pointer}
+a.ig:hover{opacity:.7}
+
+/* gelar sejajar dengan nama: ukuran & font sama, satu baris mengalir */
+.couple h2 small,.couple h2 small.pre{display:inline;font-size:inherit;font-weight:inherit;letter-spacing:inherit;opacity:1;margin:0}
+.couple h2 small.pre{margin-right:.3em}
+.couple h2 small:not(.pre):not(:empty)::before{content:", "}
