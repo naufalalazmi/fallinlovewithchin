@@ -8,6 +8,8 @@
   // Instagram: @username -> link ke profil
   $$("a.ig").forEach(a => { const u = a.textContent.trim().replace(/^@/, ""); if (u) a.href = "https://www.instagram.com/" + encodeURIComponent(u) + "/"; });
   document.title = `Undangan Pernikahan ${C.groom} & ${C.bride}`;
+  // Tanggal di cover (dari countdownTo)
+  if (valid) $(".cdate").textContent = date.toLocaleDateString("id-ID", {day:"2-digit", month:"long", year:"numeric", timeZone: tz});
 
   // Guest name from ?to=Name
   const to = new URLSearchParams(location.search).get("to");

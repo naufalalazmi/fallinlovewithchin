@@ -3,13 +3,12 @@
    ============================================================ */
 window.WEDDING = {
   groom: "Naufal",  groomTitle: "", groomFull: "Naufal Feno Al Azmi", groomDegree: "S.Kom.",  groomChildOrder: "Putra Pertama dari",
-  bride: "Chintia", brideTitle: "Ns.", brideFull: "Chintia Paulina", brideDegree: "S. Kep",  brideChildOrder: "Putri Pertama dari",
+  bride: "Chintia", brideTitle: "Ns.", brideFull: "Chintia Paulina", brideDegree: "S. Kep.",  brideChildOrder: "Putri Pertama dari",
   groomFather: "Saino",           groomMother: "Febrialis Marni",
   brideFather: "Muhammad Yulia",  brideMother: "Rela Hati Altha",
   groomInstagram: "@naufal_alazmi",
   brideInstagram: "@chintiapaulina_",
   hashtag: "#NauFallInLoveWithChintia",
-  
 
   // dateTime = ISO 8601 + zona waktu WIB (+07:00). durationHours dipakai untuk Google Calendar (perkiraan).
   // mapUrl = link Google Maps (jika diisi, peta tersemat tidak ditampilkan). venueName boleh kosong.
@@ -28,12 +27,12 @@ window.WEDDING = {
 
   banks: [
     { bank: "BCA",         account: "0322372904",     holder: "Naufal Feno Al Azmi" },
-    { bank: "Mandiri",     account: "1220015661831",  holder: "Naufal Feno Al Azmi" },
+    { bank: "Mandiri",     account: "1220015661831",  holder: "Naufal Feno Al Azmi" }
   ],
   giftAddress: "", // kosongkan jika tidak dipakai
 
   // Tempel URL Web App Apps Script (berakhir /exec) setelah deploy
-  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbzy2Nt8axo3vWdgH1OAIIxJYjMTCpVIpYgXDxQtO0WqrgZ8F7rrprrPRlLJJr61EQ8e/exec",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbzdSmUqzjiBQhQRsYeC5oSkGf2KEA4wIqhqbpaj49eOmNuOeA2FreZIhEPGKdaBdnblgA/exec",
 
   story: [
     "Segalanya bermula dari hal sederhana yang mungkin tak pernah kami sangka akan membawa sejauh ini. Sebuah balasan pada Instagram Story, percakapan singkat yang perlahan menjadi awal dari cerita yang begitu berarti.",
@@ -50,6 +49,6 @@ window.WEDDING = {
   bridePhoto: "assets/photos/bride.jpg",
   storyPhoto: "assets/photos/story.jpg",
   eventPhoto: "assets/photos/event.jpg",
-  gallery: ["assets/photos/1.jpg", "assets/photos/2.jpg", "assets/photos/3.jpg", "assets/photos/4.jpg", "assets/photos/5.jpg", "assets/photos/6.jpg", "assets/photos/7.jpg", "assets/photos/8.jpg", "assets/photos/9.jpg",],
+  gallery: ["assets/photos/1.jpg", "assets/photos/2.jpg", "assets/photos/3.jpg", "assets/photos/4.jpg", "assets/photos/5.jpg", "assets/photos/6.jpg", "assets/photos/7.jpg", "assets/photos/8.jpg", "assets/photos/9.jpg"],
   music: "assets/music/minang.mp3"
 };
