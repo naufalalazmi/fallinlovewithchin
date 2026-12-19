@@ -110,6 +110,11 @@
     list.forEach(w => {
       const d = document.createElement("div"); d.className = "wish";
       const n = document.createElement("b"); n.textContent = w.name;
+      if (w.attendance) {
+        const t = document.createElement("span"), ya = w.attendance === "Hadir";
+        t.className = "tag " + (ya ? "ya" : "tidak"); t.textContent = ya ? "Hadir" : "Tidak hadir";
+        n.append(" ", t);
+      }
       const m = document.createElement("q"); m.textContent = w.message;
       d.append(n, m); wishBox.append(d);
     });
