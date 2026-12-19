@@ -133,7 +133,8 @@
     if (f.website.value) return; // honeypot
     if (!C.rsvpEndpoint){ msg.textContent = "RSVP belum terhubung."; return; }
     const data = { name:f.name.value.trim(), attendance:f.attendance.value,
-      guests: f.attendance.value === "Attending" ? f.guests.value : "0", message:f.message.value.trim() };
+      guests: f.attendance.value === "Attending" ? f.guests.value : "0", message:f.message.value.trim(),
+      from: new URLSearchParams(location.search).get("to") || "" };
     btn.disabled = true; msg.textContent = "Mengirim…";
     try {
       const r = await fetch(C.rsvpEndpoint, { method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(data) });
