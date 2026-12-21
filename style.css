@@ -7,7 +7,9 @@
 :root{
   --brown:#4d0505; --maroon:#4d0505; --gold:#c9a24b; --ink:#2a1812;
   --hb:#5a3526;                                   /* cokelat teks utama */
-  --cg:linear-gradient(180deg,#f7eed9,#f1e4c8);   /* latar krem gradasi */
+  --cg:#f4e9d0;                                    /* latar krem satu warna (sama di atas & bawah pembatas) */
+  --mh:34px;                                       /* tinggi pita motif */
+  --mwa:87px;                                      /* lebar satu ubin motif segitiga atas */
 }
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
@@ -39,33 +41,33 @@ h1,h2,h3,.title,.btn,.drow b,.count-wish,.card b,.wish b{font-family:"Cormorant 
 .reveal{opacity:0;transform:translateY(16px);transition:.8s}.reveal.in{opacity:1;transform:none}
 
 /* ---------- Cover ---------- */
-.env{--hb:#5f2401;--gold:#b8863b;position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:100;background:#f6ead1;color:var(--hb);display:flex;flex-direction:column;overflow-y:auto;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
+.env{--hb:#5f2401;--gold:#b8863b;position:fixed;inset:0;max-width:520px;margin:0 auto;z-index:100;background:#f6ead1;color:var(--hb);display:flex;flex-direction:column;overflow:hidden;height:100vh;height:100svh;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}
 .env.open{transform:translateY(-100%)}
-.env-in{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:2.5rem 1.5rem}
-.gadang{width:min(82%,320px);height:auto;margin-bottom:1.6rem}
-.tw{font:500 1.15rem "Cormorant Garamond",serif;color:var(--hb)}
-.script{font:400 clamp(2.4rem,11vw,3.4rem)/1.2 "Pinyon Script",cursive;margin:.3rem 0 1.4rem;color:var(--hb)}
-.cdate{font:600 1.35rem "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--hb);margin:-.6rem 0 1.4rem}
-.kyth{font:500 1.15rem "Cormorant Garamond",serif;color:var(--hb)}
-.gname{font:400 1.6rem "Cormorant Garamond",serif;margin:.1rem 0 .9rem;color:var(--hb)}.gname b{font-weight:400}
-.openbtn{display:inline-flex;align-items:center;gap:.5rem;margin-top:.8rem;padding:.6rem 1rem;border:0;border-radius:6px;background:var(--hb);color:#f6ead1;font:500 .85rem Poppins,sans-serif;cursor:pointer}
+.env-in{flex:1;min-height:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:1rem 1.5rem}
+.gadang{width:auto;max-width:min(82%,320px);height:min(163px,20svh);margin-bottom:min(1.6rem,2.4svh)}
+.tw{font:500 min(1.15rem,2.8svh) "Cormorant Garamond",serif;color:var(--hb)}
+.script{font:400 clamp(1.8rem,min(11vw,7svh),3.4rem)/1.2 "Pinyon Script",cursive;margin:.2rem 0 min(1.4rem,2svh);color:var(--hb)}
+.cdate{font:600 min(1.35rem,3.2svh) "Cormorant Garamond",serif;letter-spacing:.12em;color:var(--hb);margin:0 0 min(1.4rem,2svh)}
+.kyth{font:500 min(1.15rem,2.8svh) "Cormorant Garamond",serif;color:var(--hb)}
+.gname{font:400 min(1.6rem,3.8svh) "Cormorant Garamond",serif;margin:.1rem 0 min(.9rem,1.4svh);color:var(--hb)}.gname b{font-weight:400}
+.openbtn{display:inline-flex;align-items:center;gap:.5rem;margin-top:min(.8rem,1.4svh);padding:min(.6rem,1.3svh) 1rem;border:0;border-radius:6px;background:var(--hb);color:#f6ead1;font:500 .85rem Poppins,sans-serif;cursor:pointer}
 .openbtn:hover{filter:brightness(1.08)}
 
 /* ---------- Hero ---------- */
-.hero{--gold:#b8863b;background:var(--cg);color:var(--hb);padding:2.6rem 1.5rem 3rem}
-.hero .eyebrow{margin-bottom:.6rem}
-.hero .names{color:var(--hb);margin:.2rem 0 1.8rem}
-.hframe{width:min(72%,260px);aspect-ratio:2/3;margin:0 auto 1.6rem;padding:7px;border:1px solid var(--gold);border-radius:999px}
+.hero{--gold:#b8863b;background:var(--cg);color:var(--hb);padding:calc(var(--mh) + 1.6rem) 1.5rem 3rem}
+.hero .eyebrow{font-size:1.1rem;margin-bottom:.4rem}
+.hero .names{font-size:clamp(2.3rem,10.5vw,3.1rem);color:var(--hb);margin:.1rem 0 1.2rem}
+.hframe{width:max(190px,min(72%,260px,calc((100svh - 25rem)*2/3)));aspect-ratio:2/3;margin:0 auto 1.6rem;padding:7px;border:1px solid var(--gold);border-radius:999px}
 .hphoto{width:100%;height:100%;border:4px solid var(--gold);border-radius:999px;overflow:hidden;background:var(--hb)}
 .hphoto img{width:100%;height:100%;object-fit:cover;display:block}
-.hero .btn.dark{background:var(--hb);color:#f5ecd9;border-color:var(--hb)}
-.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;max-width:300px;margin:0 auto 1rem}
-.count b{display:block;font:600 2.4rem/1.1 "Cormorant Garamond",serif;color:var(--hb)}
-.count small{font:500 1.05rem "Cormorant Garamond",serif;letter-spacing:.05em;color:var(--hb)}
+.hero .btn.dark{background:var(--hb);color:#f5ecd9;border-color:var(--hb);font-size:1rem;padding:.6rem 1.5rem}
+.count{display:grid;grid-template-columns:repeat(4,1fr);gap:.4rem;max-width:280px;margin:0 auto .6rem}
+.count b{display:block;font:600 2rem/1.1 "Cormorant Garamond",serif;font-variant-numeric:lining-nums;color:var(--hb)}
+.count small{font:500 .95rem "Cormorant Garamond",serif;letter-spacing:.05em;color:var(--hb)}
 
 /* ---------- Ayat ---------- */
-.ayat{padding-bottom:10rem}
-.ayat::after{content:"";position:absolute;left:0;right:0;bottom:0;aspect-ratio:1000/520;width:80%;margin:0 auto;background:url(assets/img/rumah-gadang.png) center/contain no-repeat;opacity:.2;pointer-events:none}
+.ayat{padding-bottom:13rem}
+.rg{position:absolute;left:0;right:0;bottom:3.4rem;aspect-ratio:1000/520;width:80%;margin:0 auto;background:url(assets/img/rumah-gadang.png) center/contain no-repeat;opacity:.2;pointer-events:none}
 .mono{display:block;width:120px;height:auto;margin:0 auto 1rem}
 .verse{font:1.5rem/2.2 Amiri,serif;direction:rtl;margin:1rem 0}
 
@@ -112,7 +114,7 @@ input,select,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid va
 
 /* ---------- Penutup ---------- */
 .closing{text-align:center;padding-top:2rem}
-.closing-in{padding:1.5rem 1.5rem 3rem}
+.closing-in{padding:1.5rem 1.5rem calc(var(--mh) + 1.4rem)}
 .closing .names{color:var(--hb)}
 .small{font-size:.9rem}
 
@@ -135,7 +137,10 @@ input,select,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid va
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-/* penanda hadir / tidak hadir di ucapan */
-.wish .tag{display:inline-block;margin-left:.5rem;padding:.05rem .6rem;border-radius:999px;font:500 .72rem/1.5 "Josefin Sans",sans-serif;letter-spacing:.04em;vertical-align:middle}
-.wish .tag.ya{background:#dcefd9;color:#2e6b3a}
-.wish .tag.tidak{background:#f3d9d6;color:#8a2c26}
+/* ---------- Motif Minangkabau: satu motif penuh untuk semua pita ---------- */
+.motif-band,.hero::before,.motif-end,main>section:not(.hero)::before{content:"";display:block;width:100%;height:var(--mh);background:url(assets/img/motif-atas.png) 0 0/var(--mwa) 100% repeat-x;pointer-events:none}
+.hero::before,.motif-end,main>section:not(.hero)::before{position:absolute;left:0;z-index:2}
+.hero::before{top:0}                                                       /* awal halaman */
+.motif-end{bottom:0;transform:scaleY(-1)}                                 /* akhir halaman: dibalik, alas segitiga di tepi bawah */
+main>section:not(.hero)::before{top:calc(var(--mh) / -2)}                  /* satu pita tepat di garis pembatas antar bagian */
+.motif-band{flex:none}.motif-band.bt{transform:scaleY(-1)}                                                     /* cover: pita atas & bawah */
