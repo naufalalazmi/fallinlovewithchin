@@ -108,6 +108,9 @@ input,select,textarea{width:100%;font:inherit;padding:.75rem;border:1px solid va
 .wish{border-left:3px solid var(--gold);background:#fffaf0;padding:.5rem 1rem}
 .wish b{display:block;color:var(--maroon)}
 .wish q{quotes:"\201C" "\201D"}
+.wish .badge{display:inline-block;margin-left:.5rem;padding:.1rem .6rem;border-radius:999px;font:500 .7rem/1.5 "Josefin Sans",sans-serif;letter-spacing:.03em;vertical-align:middle;white-space:nowrap}
+.wish .badge.hadir{background:#e6eed9;color:#3f5a2a}
+.wish .badge.tidak-hadir{background:#f3dfdc;color:#7a2a2a}
 
 /* ---------- Hadiah ---------- */
 .gift-title{font-size:2rem;color:var(--maroon);margin-bottom:.8rem}
