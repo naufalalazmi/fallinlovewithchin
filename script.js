@@ -110,11 +110,6 @@
     list.forEach(w => {
       const d = document.createElement("div"); d.className = "wish";
       const n = document.createElement("b"); n.textContent = w.name;
-      const hadir = w.attendance === "Hadir";
-      const t = document.createElement("span");
-      t.className = "badge " + (hadir ? "hadir" : "tidak-hadir");
-      t.textContent = hadir ? "✓ Hadir" : "✗ Tidak Hadir";
-      n.append(t);
       const m = document.createElement("q"); m.textContent = w.message;
       d.append(n, m); wishBox.append(d);
     });
@@ -133,7 +128,7 @@
     if (f.website.value) return; // honeypot
     if (!C.rsvpEndpoint){ msg.textContent = "RSVP belum terhubung."; return; }
     const data = { name:f.name.value.trim(), attendance:f.attendance.value,
-      guests: f.attendance.value === "Attending" ? f.guests.value : "0", message:f.message.value.trim() };
+      guests: f.attendance.value === "Attending" ? f.guests.value : "0", message:f.message.value.trim(), from: to || "" };
     btn.disabled = true; msg.textContent = "Mengirim…";
     try {
       const r = await fetch(C.rsvpEndpoint, { method:"POST", headers:{"Content-Type":"text/plain;charset=utf-8"}, body: JSON.stringify(data) });
