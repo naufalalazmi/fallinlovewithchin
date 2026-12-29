@@ -110,6 +110,13 @@
     list.forEach(w => {
       const d = document.createElement("div"); d.className = "wish";
       const n = document.createElement("b"); n.textContent = w.name;
+      const a = String(w.attendance || "");
+      if (/hadir|attending/i.test(a)) {   // label kehadiran di samping nama
+        const t = document.createElement("span");
+        const no = /tidak|not/i.test(a);
+        t.className = "tag " + (no ? "no" : "yes"); t.textContent = no ? "Tidak Hadir" : "Hadir";
+        n.append(t);
+      }
       const m = document.createElement("q"); m.textContent = w.message;
       d.append(n, m); wishBox.append(d);
     });
@@ -135,6 +142,7 @@
       const j = await r.json(); if(!j.ok) throw new Error(j.error);
       msg.textContent = "Terima kasih! Konfirmasi Anda sudah kami terima ♡";
       f.message.value = ""; loadWishes();
+      setTimeout(() => btn.disabled = false, 8000); return; // tahan sebentar agar tidak terkirim dua kali
     } catch(err){ msg.textContent = "Terjadi kesalahan. Silakan coba lagi."; }
     btn.disabled = false;
   };

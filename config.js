@@ -32,7 +32,7 @@ window.WEDDING = {
   giftAddress: "", // kosongkan jika tidak dipakai
 
   // Tempel URL Web App Apps Script (berakhir /exec) setelah deploy
-  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbzdSmUqzjiBQhQRsYeC5oSkGf2KEA4wIqhqbpaj49eOmNuOeA2FreZIhEPGKdaBdnblgA/exec",
+  rsvpEndpoint: "https://script.google.com/macros/s/AKfycbzy2Nt8axo3vWdgH1OAIIxJYjMTCpVIpYgXDxQtO0WqrgZ8F7rrprrPRlLJJr61EQ8e/exec",
 
   story: [
     "Segalanya bermula dari hal sederhana yang mungkin tak pernah kami sangka akan membawa sejauh ini. Sebuah balasan pada Instagram Story, percakapan singkat yang perlahan menjadi awal dari cerita yang begitu berarti.",
